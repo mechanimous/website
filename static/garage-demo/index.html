@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Mechanimous Garage. Interactive car showroom and dealer studio.">
+  <meta name="theme-color" content="#12141b">
+  <title>Mechanimous Garage</title>
+  <link rel="icon" href="./media/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body data-music="yes" data-mode="browser">
+  <a class="skip" href="#content">Skip to content</a>
+  <nav class="garage-nav" aria-label="Garage navigation">
+    <a id="site-home" class="garage-home" href="/" target="_top" aria-label="Mechanimous home" hidden><img alt=""></a>
+    <a id="nav-garage" href="/">Showroom</a>
+    <a id="nav-seller" href="/predajca">Dealer Studio</a>
+    <details id="garage-options" class="garage-options" hidden>
+      <summary aria-label="Options" title="Options"><span aria-hidden="true">···</span></summary>
+      <div class="options-panel">
+        <label class="locale-control">Language<select id="garage-language"></select></label>
+        <button type="button" data-showroom-only data-do="sound" aria-pressed="false">Sound off</button>
+        <button type="button" data-showroom-only data-do="origin">View original photo</button>
+        <button type="button" data-showroom-only data-do="inspect">Scene inspector</button>
+        <button type="button" data-showroom-only data-do="inventory">Find a car</button>
+        <a id="garage-credits" data-showroom-only href="./media/credits/index.html" target="_blank" rel="noopener" hidden>Asset credits</a>
+      </div>
+    </details>
+  </nav>
+  <main class="shell" id="content"><p class="loading" role="status">Opening showroom…</p></main>
+  <dialog id="detail"></dialog>
+  <div id="notice" aria-live="polite" class="notice" hidden></div>
+</body>
+</html>

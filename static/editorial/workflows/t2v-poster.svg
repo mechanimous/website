@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#11151e"/>
+  <path d="M96 110H1184" stroke="#38424f"/>
+  <text x="96" y="170" fill="#a8b4c4" font-family="monospace" font-size="20" letter-spacing="3">MECHANIMOUS / VIDEO EXPERIMENT</text>
+  <text x="96" y="365" fill="#f2eee7" font-family="Georgia,serif" font-size="86">From words to motion.</text>
+  <text x="100" y="430" fill="#b6c4d5" font-family="sans-serif" font-size="26">A local LTX-2.5 text-to-video sample</text>
+  <text x="100" y="600" fill="#a8b4c4" font-family="monospace" font-size="19">PRESS PLAY TO WATCH</text>
+</svg>

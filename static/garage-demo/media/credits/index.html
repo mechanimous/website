@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage scene and photo credits</title>
+<link rel="stylesheet" href="../../style.css">
+<body>
+<main class="shell block">
+  <a class="btn" href="../../index.html">Back to showroom</a>
+  <section class="form-panel block">
+    <h1>Scene and photo credits</h1>
+    <p class="copy">The showroom uses real photographs. The stage uses BiRefNet cutouts, original background art and contact shadows. Some cars face right in the stage composite to make selection consistent. The original photographs retain their original orientation.</p>
+    <h2>Photos</h2>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tuned_Toyota_Supra_(A80)_at_night_front.JPG">Toyota Supra A80</a> — Tokumeigakarinoaoshima, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Tuned_Subaru_Impreza_WRX_STi_(GC8)_at_night_front.JPG">Subaru Impreza WRX STi</a> — Tokumeigakarinoaoshima, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Nissan_FAIRLADY_Z_(Z33)_at_night_front.JPG">Nissan Fairlady Z</a> — Tokumeigakarinoaoshima, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mitsubishi-Lancer-EVO.jpg">Mitsubishi Lancer Evolution</a> — IFCAR, dedicated to the public domain</li>
+    </ul>
+    <h2>How the scene was made</h2>
+    <ol>
+      <li>Choose a full-car photograph and match its reflections and light direction to a garage scene.</li>
+      <li>Isolate the car with <a href="https://huggingface.co/ZhengPeng7/BiRefNet">BiRefNet</a> or trace the outline in the local browser demo.</li>
+      <li>Compare the original and the proposal, then approve the version to use on the listing.</li>
+      <li>For the arrival, the car drops as one layer, contacts the ground and settles briefly. The scene inspector records the parallel LTX-2.5 first-frame / last-frame experiment.</li>
+    </ol>
+    <p>Original soundtrack generated locally with <strong>MiniMax-Music3</strong>. <a href="https://huggingface.co/MiniMaxAI/MiniMax-Music3/blob/main/LICENSE">MiniMax-Music3 Community License</a>.</p>
+    <p>Roboto Condensed is distributed with the <a href="../FONT-LICENSE.txt">bundled font license</a>.</p>
+  </section>
+</main>
+</body>
+</html>

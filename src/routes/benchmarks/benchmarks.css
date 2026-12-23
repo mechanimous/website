@@ -1,0 +1,381 @@
+.benchmark-page {
+	--chart-cyan: var(--accent);
+	max-width: 76rem;
+}
+.benchmark-page .benchmark-header {
+	padding: 0.5rem 0 2.8rem;
+	border-bottom: 1px solid var(--line);
+}
+.benchmark-page .benchmark-kicker {
+	color: var(--gold);
+	font: 0.7rem/1.6 var(--mono);
+	letter-spacing: 0.07em;
+}
+.benchmark-page .benchmark-title {
+	max-width: 21ch;
+	margin: 0.9rem 0 1.4rem;
+	font: 400 clamp(2.6rem, 5vw, 4.65rem)/1.08 var(--serif);
+	letter-spacing: -0.035em;
+}
+.benchmark-page .benchmark-lede {
+	max-width: 66ch;
+	font-size: 1.08rem;
+	line-height: 1.8;
+	color: var(--muted);
+}
+.benchmark-page .benchmark-lede strong {
+	color: var(--ink);
+	font-weight: 500;
+}
+.benchmark-page .benchmark-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem 1.5rem;
+	margin-top: 1.6rem;
+	font: 0.72rem/1.6 var(--mono);
+	color: var(--muted);
+}
+.benchmark-page .benchmark-breadcrumbs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 1.5rem;
+	font-size: 0.8rem;
+	color: var(--muted);
+}
+.benchmark-page .benchmark-breadcrumbs a {
+	color: var(--muted);
+}
+.benchmark-page .benchmark-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem 1.5rem;
+	margin-top: 1.4rem;
+	font-size: 0.85rem;
+}
+.benchmark-page .study-intro {
+	display: grid;
+	grid-template-columns: minmax(0, 1.4fr) minmax(15rem, 0.6fr);
+	align-items: end;
+	gap: 3rem;
+}
+.benchmark-page .key-result {
+	padding: 1.5rem 0 1.5rem 1.5rem;
+	border-left: 1px solid var(--accent);
+}
+.benchmark-page .key-result > span {
+	color: var(--muted);
+	font: 0.7rem/1.6 var(--mono);
+}
+.benchmark-page .key-result strong {
+	display: block;
+	margin: 0.6rem 0;
+	color: var(--accent);
+	font: 400 clamp(2.2rem, 3.8vw, 3.8rem)/1.1 var(--serif);
+	letter-spacing: -0.04em;
+}
+.benchmark-page .key-result p {
+	color: var(--muted);
+	font-size: 0.9rem;
+	line-height: 1.7;
+}
+.benchmark-page .chapter {
+	margin-top: 3.5rem;
+	scroll-margin-top: 6rem;
+}
+.benchmark-page .chapter > h2,
+.benchmark-page .chapter-heading h2 {
+	max-width: 32ch;
+	font: 400 clamp(1.75rem, 2.8vw, 2.55rem)/1.2 var(--serif);
+	letter-spacing: -0.025em;
+}
+.benchmark-page .chapter-heading {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1.5rem;
+}
+.benchmark-page .chapter-heading a {
+	font-size: 0.8rem;
+	white-space: nowrap;
+}
+.benchmark-page .chapter > p,
+.benchmark-page .chapter-heading + p {
+	max-width: 78ch;
+	color: var(--muted);
+	line-height: 1.8;
+	margin-top: 1rem;
+}
+.benchmark-page .article-copy {
+	max-width: 76ch;
+	color: var(--muted);
+	line-height: 1.8;
+}
+.benchmark-page .article-copy p + p {
+	margin-top: 1rem;
+}
+.benchmark-page .article-copy strong {
+	color: var(--ink);
+	font-weight: 500;
+}
+.benchmark-page .chapter-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 0.58fr) minmax(0, 1fr);
+	gap: 3rem;
+}
+.benchmark-page .chapter-grid h2 {
+	font: 400 clamp(1.7rem, 2.7vw, 2.4rem)/1.2 var(--serif);
+	letter-spacing: -0.025em;
+}
+.benchmark-page .chapter-grid .article-copy {
+	max-width: 67ch;
+}
+.benchmark-page .figure {
+	margin: 1.75rem 0 0;
+	padding: 1.25rem 0;
+	border-block: 1px solid var(--line);
+}
+.benchmark-page .plot-wrap {
+	overflow-x: auto;
+}
+.benchmark-page .figure picture {
+	display: block;
+}
+.benchmark-page .figure img {
+	display: block;
+	width: 100%;
+	min-width: 37rem;
+	height: auto;
+}
+.benchmark-page .figure figcaption {
+	max-width: 90ch;
+	margin-top: 0.9rem;
+	color: var(--muted);
+	font: 0.8rem/1.7 var(--sans);
+}
+.benchmark-page .figure figcaption a {
+	margin-left: 0.4rem;
+}
+.benchmark-page .data-table {
+	margin-top: 1.5rem;
+}
+.benchmark-page .data-table table {
+	min-width: 42rem;
+	font: 0.8rem/1.6 var(--mono);
+}
+.benchmark-page .data-table caption {
+	text-align: left;
+	padding-bottom: 0.9rem;
+	color: var(--muted);
+	font: 0.8rem/1.7 var(--sans);
+}
+.benchmark-page .data-table th {
+	text-transform: none;
+	letter-spacing: 0;
+	font: 500 0.75rem/1.5 var(--sans);
+}
+.benchmark-page .data-table thead th {
+	border-top: 1px solid var(--line);
+}
+.benchmark-page .data-table tbody th {
+	color: var(--ink);
+	font: 0.8rem/1.6 var(--sans);
+}
+.benchmark-page .data-table td {
+	white-space: nowrap;
+}
+.benchmark-page .data-table td,
+.benchmark-page .data-table th {
+	padding: 0.9rem 0.85rem 0.9rem 0;
+}
+.benchmark-page .data-table .emphasis {
+	color: var(--accent);
+}
+.benchmark-page .data-table .numeric {
+	text-align: right;
+}
+.benchmark-page .table-note {
+	max-width: 90ch;
+	margin-top: 0.9rem;
+	color: var(--muted);
+	font-size: 0.8rem;
+	line-height: 1.75;
+}
+.benchmark-page .experiment-sequence {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	margin: 1.5rem 0;
+	border-block: 1px solid var(--line);
+}
+.benchmark-page .experiment-sequence > div {
+	padding: 1.2rem;
+	border-left: 1px solid var(--line);
+}
+.benchmark-page .experiment-sequence > div:first-child {
+	padding-left: 0;
+	border-left: 0;
+}
+.benchmark-page .experiment-sequence strong {
+	display: block;
+	color: var(--ink);
+	font: 500 0.95rem/1.6 var(--sans);
+}
+.benchmark-page .experiment-sequence span {
+	display: block;
+	color: var(--muted);
+	font: 0.75rem/1.6 var(--mono);
+	margin-top: 0.35rem;
+}
+.benchmark-page .experiment-sequence .enabled strong {
+	color: var(--accent);
+}
+.benchmark-page .configuration {
+	margin: 0;
+}
+.benchmark-page .configuration > div {
+	display: grid;
+	grid-template-columns: 8rem 1fr;
+	gap: 1rem;
+	padding: 0.85rem 0;
+	border-bottom: 1px solid var(--line);
+}
+.benchmark-page .configuration dt {
+	color: var(--muted);
+	font: 0.74rem/1.6 var(--mono);
+}
+.benchmark-page .configuration dd {
+	margin: 0;
+	font-size: 0.87rem;
+	line-height: 1.75;
+	overflow-wrap: anywhere;
+}
+.benchmark-page .configuration code {
+	font-size: 0.76rem;
+}
+.benchmark-page .decision-list {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 2rem;
+	margin-top: 1.6rem;
+}
+.benchmark-page .decision-list h3 {
+	font: 500 1rem/1.5 var(--sans);
+	color: var(--accent);
+}
+.benchmark-page .decision-list p {
+	margin-top: 0.6rem;
+	color: var(--muted);
+	font-size: 0.9rem;
+	line-height: 1.75;
+}
+.benchmark-page .evidence-footer {
+	margin-top: 3.5rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--line);
+}
+.benchmark-page .evidence-footer h2 {
+	font: 500 1rem/1.5 var(--sans);
+}
+.benchmark-page .evidence-footer > p {
+	max-width: 90ch;
+	margin-top: 0.75rem;
+	color: var(--muted);
+	font-size: 0.82rem;
+	line-height: 1.8;
+}
+.benchmark-page .source-digest {
+	display: block;
+	font: 0.68rem/1.7 var(--mono);
+	overflow-wrap: anywhere;
+	color: var(--muted);
+}
+.benchmark-page .next-reading {
+	margin-top: 2.75rem;
+	padding: 1.5rem 0;
+	border-block: 1px solid var(--line);
+}
+.benchmark-page .next-reading > h2 {
+	font: 0.7rem/1.6 var(--mono);
+	color: var(--gold);
+	letter-spacing: 0.07em;
+}
+.benchmark-page .reading-links {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.7rem;
+	margin-top: 1rem;
+}
+.benchmark-page .reading-links a {
+	display: block;
+	font-size: 0.93rem;
+	text-decoration: none;
+}
+.benchmark-page .reading-links a:hover {
+	text-decoration: underline;
+}
+.benchmark-page .reading-links span {
+	display: block;
+	margin-top: 0.5rem;
+	color: var(--muted);
+	font-size: 0.8rem;
+	line-height: 1.65;
+}
+@media (max-width: 52rem) {
+	.benchmark-page .study-intro,
+	.benchmark-page .chapter-grid {
+		grid-template-columns: 1fr;
+		gap: 1.75rem;
+	}
+	.benchmark-page .key-result {
+		max-width: 32rem;
+		padding-block: 0.5rem;
+	}
+	.benchmark-page .decision-list {
+		gap: 1.3rem;
+	}
+	.benchmark-page .reading-links {
+		grid-template-columns: 1fr;
+		gap: 1.25rem;
+	}
+}
+@media (max-width: 35rem) {
+	.benchmark-page .figure picture {
+		max-width: 25rem;
+		margin-inline: auto;
+	}
+	.benchmark-page .figure picture img {
+		min-width: 0;
+	}
+	.benchmark-page .benchmark-title {
+		font-size: 2.7rem;
+	}
+	.benchmark-page .benchmark-lede {
+		font-size: 1rem;
+	}
+	.benchmark-page .chapter {
+		margin-top: 2.75rem;
+	}
+	.benchmark-page .chapter-heading {
+		align-items: start;
+		flex-direction: column;
+		gap: 0.75rem;
+	}
+	.benchmark-page .decision-list {
+		grid-template-columns: 1fr;
+	}
+	.benchmark-page .experiment-sequence {
+		grid-template-columns: 1fr;
+	}
+	.benchmark-page .experiment-sequence > div,
+	.benchmark-page .experiment-sequence > div:first-child {
+		padding: 0.9rem 0;
+		border-left: 0;
+	}
+	.benchmark-page .experiment-sequence > div + div {
+		border-top: 1px solid var(--line);
+	}
+	.benchmark-page .configuration > div {
+		grid-template-columns: 1fr;
+		gap: 0.35rem;
+	}
+}

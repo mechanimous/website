@@ -1,0 +1,4 @@
+campaign_date,power_limit_W_per_GPU,prefill_cold64_min_pct,prefill_cold64_max_pct,decode_tasks_min_pct,decode_tasks_max_pct,energy_cold64_min_pct,energy_cold64_max_pct,energy_thinking_min_pct,energy_thinking_max_pct
+2026-09-14,260,2.22,2.27,0.60,0.88,1.69,1.89,2.72,2.82
+2026-09-14,270,4.02,4.07,1.42,1.54,3.77,3.98,6.08,6.19
+2026-09-14,280,5.43,5.48,1.85,2.02,6.35,6.56,9.10,9.20

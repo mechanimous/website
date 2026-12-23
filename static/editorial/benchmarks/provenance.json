@@ -1,0 +1,124 @@
+{
+  "revision": "2026-11-10-editorial-extract-4",
+  "author": "Zenith Runeblade",
+  "evidenceKind": "Measured",
+  "scope": "Selected aggregate figures transcribed from three dated first-party reports. Not raw measurements, an independent rerun, or a model leaderboard.",
+  "sources": [
+    {
+      "title": "P2P on two RTX 3090 GPUs \u2014 results, 10 September 2026",
+      "testDate": "2026-09-10",
+      "sourceSha256": "e828d0c5d609b91dd11c1694227d7fb5a051ea4c02bd4b92f0a7c29ee4192123",
+      "extract": "rtx-3090-p2p.csv",
+      "method": "B1 (NCCL P2P off), C (on), B2 (off). Rates are separate arm medians; percentage changes are medians of matched per-repeat C / mean(B1,B2) - 1. Cold cases have four matched triplets and hot cases five.",
+      "limitations": "One chronological block; hot prefill rates count only uncached tokens. GPU tests completed, but the source report still lacks a kernel-log check covering the load window. No general stability claim.",
+      "supplementalExtracts": [
+        {
+          "file": "rtx-3090-p2p-ttft.csv",
+          "rows": 3,
+          "meaning": "Separate client time-to-first-token arm medians in seconds for cold 8K, 32K and 64K. Direct report transcription; not paired percentages."
+        }
+      ]
+    },
+    {
+      "title": "250, 260, 270 or 280 W: a fine comparison with automatic cooling",
+      "testDate": "2026-09-14",
+      "sourceSha256": "03d2ef1806788d5bd71902e9d64571c778e0285eba76448969c654e3a081a4e6",
+      "extract": "rtx-3090-power-limits.csv",
+      "method": "Sequential symmetric per-GPU limits: 250, 270, 260, 280, 250 W. Medians of three assessed cold64/text/code runs and two cold128/thinking runs after warmup. Hotspot is the maximum across assessed tasks for that visit.",
+      "limitations": "One non-randomized campaign. Forced output lengths do not measure answer quality. GPU energy is from summed NVML energy-counter deltas, not whole-PC wall energy. Neither sound pressure nor room temperature was measured.",
+      "supplementalExtracts": [
+        {
+          "file": "rtx-3090-power-tradeoffs.csv",
+          "rows": 3,
+          "meaning": "Reported percentage ranges against the opening and closing 250 W controls. Decode range spans text, code and forced-thinking tasks. These are not confidence intervals."
+        }
+      ]
+    },
+    {
+      "title": "Automatic motherboard airflow on two RTX 3090 GPUs",
+      "testDate": "2026-09-13",
+      "sourceSha256": "977d2eb52f80bfea2dc88a653ce197e22ef63fbceb709364f1aa7825b7ddaff6",
+      "extract": "rtx-3090-airflow-thermals.csv",
+      "method": "42 sequential requests: automatic board curve, then original motherboard policy. Seven blocks of cold64/prose/code per arm; four warmup blocks, three retained repetitions per workload. Thermal values are means and observed maxima within the retained cold64 windows. GPU caps and LACT curves unchanged at 250 W per GPU.",
+      "limitations": "One chronological automatic-to-original comparison, no return arm, no ambient normalization, no sound-pressure or whole-computer energy measurement, and no proven equilibrium. LACT VRAM is a reported channel without confirmed memory-junction calibration. Six sampled software-thermal flags occurred at simultaneously reported 0% utilization. Tiny speed differences are descriptive variation; no universal temperature, lifespan or performance claim.",
+      "supplementalExtracts": [
+        {
+          "file": "rtx-3090-airflow-performance.csv",
+          "rows": 4,
+          "meaning": "Original/automatic median prefill or decode rates and report percentage changes, three retained repetitions per workload and arm. Only the two cold64 prefill arm values enter the prefill index."
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "file": "p2p-phase-gains.svg",
+      "inputs": [
+        "rtx-3090-p2p.csv"
+      ],
+      "meaning": "Cold-row paired prefill and decode percentage effects, zero-based horizontal scale.",
+      "sha256": "9cafd9a2300ef6bf1577fd37c66c39f16628f23ffa7c5186fca75320657e67d8"
+    },
+    {
+      "file": "power-speed-energy.svg",
+      "inputs": [
+        "rtx-3090-power-tradeoffs.csv"
+      ],
+      "meaning": "Cold64 prefill throughput and whole-request GPU energy percentage ranges, zero-based horizontal scale. Solid bar reaches lower bound; translucent endpoint reaches upper bound.",
+      "sha256": "b45c7c9e48645780acbde8d77771eb95ac0a3a0824ed61544947e62ccc954671"
+    },
+    {
+      "file": "power-request-time.svg",
+      "inputs": [
+        "rtx-3090-power-limits.csv"
+      ],
+      "meaning": "Cold128 total request medians in chronological visit order, in seconds on a zero-based scale.",
+      "sha256": "bee7d6fb9a8a55ab406363272978792b4b9d2b59e7a07f8bef91bdaec6ae4211"
+    },
+    {
+      "file": "airflow-temperatures.svg",
+      "inputs": [
+        "rtx-3090-airflow-thermals.csv"
+      ],
+      "meaning": "Paired bars show reported channel means during the three retained cold64 windows per arm, degrees Celsius on a zero-based scale. Means are not confidence intervals; observed maxima remain in the CSV and article table.",
+      "sha256": "3da17bf0f6966621d0b5d48babaa57222c6ebb551228083629f722f9b79c1b0a"
+    },
+    {
+      "file": "p2p-phase-gains-mobile.svg",
+      "inputs": [
+        "rtx-3090-p2p.csv"
+      ],
+      "variantOf": "p2p-phase-gains.svg",
+      "meaning": "Mobile layout with direct labels and a shared zero-based scale. Cold-row paired prefill and decode percentage effects, zero-based horizontal scale.",
+      "sha256": "a69ba1fb9e7de3289f85aa28198b5f675710bcfdb4794a6f49cd4d03d4f7a672"
+    },
+    {
+      "file": "power-speed-energy-mobile.svg",
+      "inputs": [
+        "rtx-3090-power-tradeoffs.csv"
+      ],
+      "variantOf": "power-speed-energy.svg",
+      "meaning": "Mobile layout with direct labels and a shared zero-based scale. Cold64 prefill throughput and whole-request GPU energy percentage ranges, zero-based horizontal scale. Solid bar reaches lower bound; translucent endpoint reaches upper bound.",
+      "sha256": "437b77014d3f625bb15331f22f16d39c7f34834cb3f3615ca7c9d9ed367716d8"
+    },
+    {
+      "file": "power-request-time-mobile.svg",
+      "inputs": [
+        "rtx-3090-power-limits.csv"
+      ],
+      "variantOf": "power-request-time.svg",
+      "meaning": "Mobile layout with direct labels and a shared zero-based scale. Cold128 total request medians in chronological visit order, in seconds on a zero-based scale.",
+      "sha256": "b2a98439f6fa989f3f8ccf3ddbb4faad5a2bf9112807e7fc73441b78133a57b2"
+    },
+    {
+      "file": "airflow-temperatures-mobile.svg",
+      "inputs": [
+        "rtx-3090-airflow-thermals.csv"
+      ],
+      "variantOf": "airflow-temperatures.svg",
+      "meaning": "Mobile layout with direct labels and a shared zero-based scale. Paired bars show reported channel means during the three retained cold64 windows per arm, degrees Celsius on a zero-based scale. Means are not confidence intervals; observed maxima remain in the CSV and article table.",
+      "sha256": "585c7972f88431c4a0b8726407a36cbbe70f25fb4c98de565a13bc4145d6f802"
+    }
+  ],
+  "figureRenderer": "Matplotlib 3.11.2; figures use only the published CSV aggregates; no raw-run reanalysis."
+}

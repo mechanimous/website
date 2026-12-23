@@ -1,0 +1,30 @@
+[
+  {
+    "id": "supra",
+    "brand": "Toyota",
+    "model": "Supra A80",
+    "body": "Kupé",
+    "color": "Biela"
+  },
+  {
+    "id": "impreza",
+    "brand": "Subaru",
+    "model": "Impreza WRX STi",
+    "body": "Sedan",
+    "color": "Čierna"
+  },
+  {
+    "id": "fairlady",
+    "brand": "Nissan",
+    "model": "Fairlady Z",
+    "body": "Kupé",
+    "color": "Čierna"
+  },
+  {
+    "id": "evo",
+    "brand": "Mitsubishi",
+    "model": "Lancer Evolution",
+    "body": "Sedan",
+    "color": "Sivá"
+  }
+]

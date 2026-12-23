@@ -1,0 +1,7 @@
+campaign_date,scenario,matched_triplets,prefill_B1_tok_s,prefill_C_tok_s,prefill_B2_tok_s,paired_prefill_change_percent,paired_decode_change_percent,paired_TTFT_change_percent
+2026-09-10,Cold 8K,4,1529.59,1668.04,1521.89,9.33,2.36,-8.49
+2026-09-10,Cold 32K,4,1412.01,1534.07,1401.20,9.06,1.73,-8.29
+2026-09-10,Cold 64K,4,1284.81,1382.62,1278.08,7.87,1.98,-7.29
+2026-09-10,Hot 8K,5,614.72,662.16,638.81,5.42,2.41,-5.52
+2026-09-10,Hot 32K,5,1107.19,1185.21,1115.16,6.73,1.99,-5.66
+2026-09-10,Hot 64K,5,989.43,1046.82,998.89,5.27,1.52,-4.81

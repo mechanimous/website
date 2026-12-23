@@ -1,0 +1,5 @@
+scenario_id,workload,metric,original_median_tokens_s,automatic_median_tokens_s,reported_change_percent,retained_repetitions_per_arm
+cold64-prefill,Cold 65429-token input,Prefill,1396.78,1400.54,0.27,3
+cold64-decode,256 tokens after long input,Decode,65.98,65.31,-1.02,3
+prose-decode,512-token prose,Decode,65.57,64.8,-1.18,3
+code-decode,512-token code,Decode,90.74,89.89,-0.93,3

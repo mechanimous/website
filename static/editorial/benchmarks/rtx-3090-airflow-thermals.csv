@@ -1,0 +1,8 @@
+sensor_id,reported_sensor,original_mean_c,original_observed_max_c,automatic_mean_c,automatic_observed_max_c,reported_mean_change_c,retained_cold64_windows_per_arm
+upper-core,Upper core,73.25,75.0,69.24,71.0,-4.01,3
+upper-hotspot,Upper hotspot,91.74,94.0,88.19,90.0,-3.55,3
+upper-vram,Upper LACT VRAM channel,84.74,87.0,81.19,83.0,-3.55,3
+lower-core,Lower core,64.19,66.0,62.38,64.0,-1.81,3
+lower-hotspot,Lower hotspot,75.28,77.0,73.47,75.0,-1.81,3
+lower-vram,Lower LACT VRAM channel,69.81,72.0,67.9,70.0,-1.91,3
+cpu-guard,CPU Tctl/CCD guard maximum,64.68,70.5,61.21,62.5,-3.47,3

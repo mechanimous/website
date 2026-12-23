@@ -1,0 +1,621 @@
+{
+  "schema_version": "mechanimous.publication-package@1",
+  "supersedes": {
+    "publication_revision": "2026-09-10.catalogue.v3",
+    "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0"
+  },
+  "publication_revision": "2026-09-10.catalogue.v4",
+  "publication_status": "draft",
+  "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+  "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+  "evidence_scheme": "mechanimous.publication-evidence@1",
+  "payload_files": [
+    {
+      "path": "asset-manifest.json",
+      "digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "bytes": 268
+    },
+    {
+      "path": "catalogue.json",
+      "digest": "sha256:06b96e6ffac9da24a7899a6176516aa0848fdfc80a653d7c4b77d211c883add7",
+      "bytes": 19692
+    },
+    {
+      "path": "evidence.json",
+      "digest": "sha256:6cd25f1b06b22310c1d996037ccb08db6bbf5887f4a01dc29473ddfe701eff6e",
+      "bytes": 16291
+    },
+    {
+      "path": "illustrations.json",
+      "digest": "sha256:3235f1839dec791d19d514859ac61b38c2ca6e1b9f42d6a009dc56ccea085f40",
+      "bytes": 4983
+    }
+  ],
+  "package_digest_method": "SHA-256 of payload_files sorted by path and serialized as UTF-8 JSON with sorted keys, no extra whitespace, and literal Unicode. Each file digest covers its exact bytes. This detached manifest is excluded from the digest to avoid self-reference.",
+  "approved_by": null,
+  "approved_at": null,
+  "approved_publication_package_digest": null,
+  "rights_and_provenance": {
+    "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+    "source_kind": "internal",
+    "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+    "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+    "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+    "licence": null,
+    "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+    "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+    "publication_rights_status": "pending_operator_review"
+  },
+  "artifacts": [
+    {
+      "artifact_id": "mechanimous.use-case.drawing-to-animation",
+      "source_product_id": "creative-workshop",
+      "source_revision": "sha256:b48c2da0853e2ab808687a61822d14439d2ae510836b30f21f49a20d413dd041",
+      "source_digest": "sha256:b48c2da0853e2ab808687a61822d14439d2ae510836b30f21f49a20d413dd041",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-drawing-to-animation",
+          "digest": "sha256:b48c2da0853e2ab808687a61822d14439d2ae510836b30f21f49a20d413dd041",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-drawing-to-animation",
+          "digest": "sha256:9220b1830e4891a1d18695ce91d102ad5c56868f6c7abbbf42c1f66382afebd9",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=drawing-to-animation",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.drawing-to-animation"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/0/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-drawing-to-animation"
+        ],
+        "catalogue.json#/cases/0/{businessContribution,builderContribution}": [
+          "design-drawing-to-animation"
+        ],
+        "catalogue.json#/cases/0/example": [
+          "illustration-drawing-to-animation"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.mechanic-diagnostic-copilot",
+      "source_product_id": "mechanic",
+      "source_revision": "sha256:9bed5990a6244f6c152997b9f5c7649f575672b60e2effa67a453f7d788b92c1",
+      "source_digest": "sha256:9bed5990a6244f6c152997b9f5c7649f575672b60e2effa67a453f7d788b92c1",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-mechanic-diagnostic-copilot",
+          "digest": "sha256:9bed5990a6244f6c152997b9f5c7649f575672b60e2effa67a453f7d788b92c1",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-mechanic-diagnostic-copilot",
+          "digest": "sha256:e8b0ab6f515dc92e3f7555d3e4712facbfc3345caac4df9b38b37a33f7c9fc9c",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=mechanic-diagnostic-copilot",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.mechanic-diagnostic-copilot"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/1/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-mechanic-diagnostic-copilot"
+        ],
+        "catalogue.json#/cases/1/{businessContribution,builderContribution}": [
+          "design-mechanic-diagnostic-copilot"
+        ],
+        "catalogue.json#/cases/1/example": [
+          "illustration-mechanic-diagnostic-copilot"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.auto-dealer-vehicle-trading",
+      "source_product_id": "auto-dealer",
+      "source_revision": "sha256:272c40983a66fc54da5704edc4ce4bb3035be1b7398de6e29f6c9df3edd5c2f3",
+      "source_digest": "sha256:272c40983a66fc54da5704edc4ce4bb3035be1b7398de6e29f6c9df3edd5c2f3",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-auto-dealer-vehicle-trading",
+          "digest": "sha256:272c40983a66fc54da5704edc4ce4bb3035be1b7398de6e29f6c9df3edd5c2f3",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-auto-dealer-vehicle-trading",
+          "digest": "sha256:073a2b31747957e001bc1733d6d1aca06e6b754ef295383a422c6a4810189e36",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=auto-dealer-vehicle-trading",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.auto-dealer-vehicle-trading"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/2/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-auto-dealer-vehicle-trading"
+        ],
+        "catalogue.json#/cases/2/{businessContribution,builderContribution}": [
+          "design-auto-dealer-vehicle-trading"
+        ],
+        "catalogue.json#/cases/2/example": [
+          "illustration-auto-dealer-vehicle-trading"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.salon-client-visits",
+      "source_product_id": "beauty-salon",
+      "source_revision": "sha256:d5a5636d62c6b64e00a285392eabc86f7c79231c38bb02e2681e6500c7c1e9e0",
+      "source_digest": "sha256:d5a5636d62c6b64e00a285392eabc86f7c79231c38bb02e2681e6500c7c1e9e0",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-salon-client-visits",
+          "digest": "sha256:d5a5636d62c6b64e00a285392eabc86f7c79231c38bb02e2681e6500c7c1e9e0",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-salon-client-visits",
+          "digest": "sha256:05080110567fc68a3b2401de1f14d13c159a0312163ba8532ea28ea49354f1d4",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=salon-client-visits",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.salon-client-visits"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/3/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-salon-client-visits"
+        ],
+        "catalogue.json#/cases/3/{businessContribution,builderContribution}": [
+          "design-salon-client-visits"
+        ],
+        "catalogue.json#/cases/3/example": [
+          "illustration-salon-client-visits"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.metal-workshop-job-memory",
+      "source_product_id": "metal-workshop",
+      "source_revision": "sha256:35378d48511b1c907975879deb0920e36da07659cf8f5044479456e94e409f75",
+      "source_digest": "sha256:35378d48511b1c907975879deb0920e36da07659cf8f5044479456e94e409f75",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-metal-workshop-job-memory",
+          "digest": "sha256:35378d48511b1c907975879deb0920e36da07659cf8f5044479456e94e409f75",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-metal-workshop-job-memory",
+          "digest": "sha256:35b4890ff226a0b9c8f7f49e5567b1309540a0ee5420b2509b519f0c6a1a700c",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=metal-workshop-job-memory",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.metal-workshop-job-memory"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/4/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-metal-workshop-job-memory"
+        ],
+        "catalogue.json#/cases/4/{businessContribution,builderContribution}": [
+          "design-metal-workshop-job-memory"
+        ],
+        "catalogue.json#/cases/4/example": [
+          "illustration-metal-workshop-job-memory"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.lawyer-case-preparation",
+      "source_product_id": "lawyer",
+      "source_revision": "sha256:475fc872aa4fcac0f694dea10fb08f07f72aa4ab6d1040016e0b8f87f54be981",
+      "source_digest": "sha256:475fc872aa4fcac0f694dea10fb08f07f72aa4ab6d1040016e0b8f87f54be981",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-lawyer-case-preparation",
+          "digest": "sha256:475fc872aa4fcac0f694dea10fb08f07f72aa4ab6d1040016e0b8f87f54be981",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-lawyer-case-preparation",
+          "digest": "sha256:4da80405cbdba7922ef166f1ef4e9d745dc4e1326d5fa36dc3aa1d5f1b6bd46a",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=lawyer-case-preparation",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.lawyer-case-preparation"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/5/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-lawyer-case-preparation"
+        ],
+        "catalogue.json#/cases/5/{businessContribution,builderContribution}": [
+          "design-lawyer-case-preparation"
+        ],
+        "catalogue.json#/cases/5/example": [
+          "illustration-lawyer-case-preparation"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.broker-comparable-offers",
+      "source_product_id": "financial-broker",
+      "source_revision": "sha256:c6d91db9f285cce360795fe508a7bb52c885a4f2e81e1caa8dc3391ccb299da4",
+      "source_digest": "sha256:c6d91db9f285cce360795fe508a7bb52c885a4f2e81e1caa8dc3391ccb299da4",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-broker-comparable-offers",
+          "digest": "sha256:c6d91db9f285cce360795fe508a7bb52c885a4f2e81e1caa8dc3391ccb299da4",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-broker-comparable-offers",
+          "digest": "sha256:0453792f7e4550ece12a9b251c9b3ef9362626365931c42ef9a4d961985c3b1c",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=broker-comparable-offers",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.broker-comparable-offers"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/6/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-broker-comparable-offers"
+        ],
+        "catalogue.json#/cases/6/{businessContribution,builderContribution}": [
+          "design-broker-comparable-offers"
+        ],
+        "catalogue.json#/cases/6/example": [
+          "illustration-broker-comparable-offers"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.municipal-inbox-preparation",
+      "source_product_id": "municipal-office",
+      "source_revision": "sha256:d9ef715a80c155ed83b5b1e3a0f6c6806b61753edf403320b5e9ed2f6b3ad15c",
+      "source_digest": "sha256:d9ef715a80c155ed83b5b1e3a0f6c6806b61753edf403320b5e9ed2f6b3ad15c",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-municipal-inbox-preparation",
+          "digest": "sha256:d9ef715a80c155ed83b5b1e3a0f6c6806b61753edf403320b5e9ed2f6b3ad15c",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-municipal-inbox-preparation",
+          "digest": "sha256:036901d6a1f49eb066c57b5a93c055bee4dc14c161b0080b17dfd4d675c36b83",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=municipal-inbox-preparation",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.municipal-inbox-preparation"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/7/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-municipal-inbox-preparation"
+        ],
+        "catalogue.json#/cases/7/{businessContribution,builderContribution}": [
+          "design-municipal-inbox-preparation"
+        ],
+        "catalogue.json#/cases/7/example": [
+          "illustration-municipal-inbox-preparation"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.home-everyday-support",
+      "source_product_id": "home-assistant",
+      "source_revision": "sha256:448f5aafce047dae17f33a70d90b3b2a25e86156c9bbbda4f3b41cdd33170c43",
+      "source_digest": "sha256:448f5aafce047dae17f33a70d90b3b2a25e86156c9bbbda4f3b41cdd33170c43",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-home-everyday-support",
+          "digest": "sha256:448f5aafce047dae17f33a70d90b3b2a25e86156c9bbbda4f3b41cdd33170c43",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-home-everyday-support",
+          "digest": "sha256:0f8742a0d2c6bc918189052258c5035d39fd9424bde766cf4ef088b4abee7e98",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=home-everyday-support",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.home-everyday-support"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/8/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-home-everyday-support"
+        ],
+        "catalogue.json#/cases/8/{businessContribution,builderContribution}": [
+          "design-home-everyday-support"
+        ],
+        "catalogue.json#/cases/8/example": [
+          "illustration-home-everyday-support"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    },
+    {
+      "artifact_id": "mechanimous.use-case.home-growing-plan",
+      "source_product_id": "home-assistant",
+      "source_revision": "sha256:c248fbf2478cb8a58084c80358ac602217d041326ccabc5911a4fbec6ab0cc14",
+      "source_digest": "sha256:c248fbf2478cb8a58084c80358ac602217d041326ccabc5911a4fbec6ab0cc14",
+      "publication_revision": "2026-09-10.catalogue.v4",
+      "publication_package_digest": "sha256:90ba4ce8942c4feffb53abf5bc0636d703f15c17cee8d4acd669305d275aeef7",
+      "asset_manifest_digest": "sha256:69993cc4d4d509e491e5d50e283d7249e7024c49816d5a666a8ddef86e5247f6",
+      "evidence_scheme": "mechanimous.publication-evidence@1",
+      "evidence_refs": [
+        {
+          "evidence_id": "design-home-growing-plan",
+          "digest": "sha256:c248fbf2478cb8a58084c80358ac602217d041326ccabc5911a4fbec6ab0cc14",
+          "evidence_class": "design_source"
+        },
+        {
+          "evidence_id": "illustration-home-growing-plan",
+          "digest": "sha256:bd35455a3f39bbc7c364df100a3f520633c2f65a44ab9669834aa27aff4fff7c",
+          "evidence_class": "synthetic_demonstration"
+        }
+      ],
+      "content_status": "concept",
+      "publication_status": "draft",
+      "rights_and_provenance": {
+        "text_origin": "English summaries reworked to restore problem context and natural explanations from the previous public-safe draft at the operator's request. Original design-source references retained; no new execution or client-result claims.",
+        "source_kind": "internal",
+        "source_reproduction": "The public payload contains summaries, not the private source snapshots or client PDFs.",
+        "synthetic_material": "Inputs and draft outputs were manually written for this review. They are not software execution results or client records.",
+        "assets": "No photographs, client marks, PDFs, fonts or third-party media are included in this package.",
+        "licence": null,
+        "licence_note": "No licence is inferred from the LychD code licence. Approval of these exact publication bytes remains pending.",
+        "privacy_review": "Draft text checked for real client identifiers, private source paths and unsupported operational results.",
+        "publication_rights_status": "pending_operator_review"
+      },
+      "approved_by": null,
+      "approved_at": null,
+      "approved_publication_package_digest": null,
+      "canonical_url": "https://mechanimous.ai/?view=services&case=home-growing-plan",
+      "canonical_url_status": "proposed_for_local_review_not_yet_published",
+      "supersedes": {
+        "publication_revision": "2026-09-10.catalogue.v3",
+        "publication_package_digest": "sha256:6562dfb7547111d70887bd6fe3eee9f641287dc2e21de86bebaff05094f13ee0",
+        "artifact_id": "mechanimous.use-case.home-growing-plan"
+      },
+      "claim_evidence_map": {
+        "catalogue.json#/cases/9/{product,title,audience,problem,outcome,workflow,authority,limitations}": [
+          "design-home-growing-plan"
+        ],
+        "catalogue.json#/cases/9/{businessContribution,builderContribution}": [
+          "design-home-growing-plan"
+        ],
+        "catalogue.json#/cases/9/example": [
+          "illustration-home-growing-plan"
+        ]
+      },
+      "contribution_copy_note": "Business and builder contributions are suggested exercises derived from the concept, not descriptions of a running programme or a funded client engagement."
+    }
+  ]
+}

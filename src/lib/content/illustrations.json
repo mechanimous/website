@@ -1,0 +1,75 @@
+{
+  "evidence_scheme": "mechanimous.publication-evidence@1",
+  "examples": [
+    {
+      "evidence_id": "illustration-drawing-to-animation",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "An artist draws a crayon moon creature and asks it to wave once.",
+      "proposed_output": "Animation brief: one gentle wave, a fixed camera, and the original colours, crayon texture and paper background. This is a brief, not a rendered clip."
+    },
+    {
+      "evidence_id": "illustration-mechanic-diagnostic-copilot",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "The customer reports a fault when the engine is warm, but only a cold-start reading exists.",
+      "proposed_output": "The reported condition has not been measured. Ask the mechanic what to check when warm before ranking causes."
+    },
+    {
+      "evidence_id": "illustration-auto-dealer-vehicle-trading",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "One listing includes service records. A cheaper alternative has no history or repair estimate.",
+      "proposed_output": "Request the cheaper vehicle's history and a technical assessment before estimating its margin."
+    },
+    {
+      "evidence_id": "illustration-salon-client-visits",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "Could I come on Friday afternoon? The customer has not named a service.",
+      "proposed_output": "Which service would you like? We need that detail before checking a suitable slot. No appointment is booked."
+    },
+    {
+      "evidence_id": "illustration-metal-workshop-job-memory",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "Two notes specify widths of 600 mm and 640 mm; neither points to an approved drawing.",
+      "proposed_output": "The widths conflict. Confirm the approved specification before preparing production work."
+    },
+    {
+      "evidence_id": "illustration-lawyer-case-preparation",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "A message says goods arrived on Monday, but the attached receipt has no delivery date.",
+      "proposed_output": "Monday is an allegation in the message, not a date confirmed by the receipt. Request dated delivery evidence."
+    },
+    {
+      "evidence_id": "illustration-broker-comparable-offers",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "Two insurance offers have different prices and different coverage limits.",
+      "proposed_output": "The prices are not yet comparable. Show the limits and ask the broker which common basis to use."
+    },
+    {
+      "evidence_id": "illustration-municipal-inbox-preparation",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "A submission mentions an attached plan, but the approved test copy contains only the message.",
+      "proposed_output": "The plan is missing from this copy. Draft a request for the clerk to review; nothing has been sent."
+    },
+    {
+      "evidence_id": "illustration-home-everyday-support",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "Add rice to my shopping list. There is no confirmed record of the rice left at home.",
+      "proposed_output": "Draft list item: rice. Current stock is unknown, and no order has been placed."
+    },
+    {
+      "evidence_id": "illustration-home-growing-plan",
+      "evidence_class": "synthetic_demonstration",
+      "production_method": "Manually authored input and proposed output, reworded for this revision; no software was executed.",
+      "input": "The household uses herbs weekly and has two balcony pots, but light and water access are unrecorded.",
+      "proposed_output": "Today: check light and water. This week: choose herbs you use. Hold off buying supplies until the space is understood."
+    }
+  ]
+}

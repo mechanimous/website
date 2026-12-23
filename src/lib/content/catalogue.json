@@ -1,0 +1,344 @@
+{
+  "schemaVersion": "mechanimous.catalogue@1",
+  "publicationRevision": "2026-09-10.catalogue.v4",
+  "publicationStatus": "draft",
+  "title": "A useful place to start",
+  "intro": "Explore real kinds of work where an AI system could help. Bring knowledge of the job, build a small example, or help test whether it is useful.",
+  "statusNote": "Every use case below is a Concept: a proposed workflow, not an implemented product or a completed client project.",
+  "exampleNote": "Examples use invented inputs and manually written draft outputs. They illustrate the idea; they are not results from running software.",
+  "contactEmail": "contact@mechanimous.ai",
+  "categories": [
+    "Creative and learning",
+    "Automotive",
+    "Local operations",
+    "Professional services",
+    "Public sector",
+    "Home and care"
+  ],
+  "cases": [
+    {
+      "slug": "drawing-to-animation",
+      "productId": "creative-workshop",
+      "product": "Creative Workshop",
+      "title": "Bring a drawing to life",
+      "category": "Creative and learning",
+      "audience": "Families, teachers and creative workshop hosts",
+      "status": "concept",
+      "problem": "AI becomes easier to understand when you can try it with something you made yourself.",
+      "outcome": "Turn an original drawing into a short, silent animation, then compare what the model kept or changed.",
+      "workflow": [
+        "Photograph only the drawing and choose one simple movement.",
+        "Generate a short clip and compare it with the original.",
+        "Review together, credit the artist and let them choose whether to keep or share it."
+      ],
+      "authority": "The artist directs; the host reviews. Sharing a child's work needs agreement with their guardian and host.",
+      "limitations": [
+        "Speed and fidelity need testing. Any fallback sample must be clearly labelled."
+      ],
+      "example": {
+        "label": "Illustrative animation brief · invented drawing",
+        "input": "An artist draws a crayon moon creature and asks it to wave once.",
+        "output": "Animation brief: one gentle wave, a fixed camera, and the original colours, crayon texture and paper background. This is a brief, not a rendered clip."
+      },
+      "businessContribution": "Ask a teacher or activity host what would make a small creative session useful. Help welcome participants, manage the queue and explain what the model changed.",
+      "builderContribution": "Prepare a repeatable drawing-to-video workflow, keep its inputs and settings with the output, and measure waiting time before offering a live demonstration.",
+      "evidenceRefs": [
+        "design-drawing-to-animation",
+        "illustration-drawing-to-animation"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=drawing-to-animation"
+    },
+    {
+      "slug": "mechanic-diagnostic-copilot",
+      "productId": "mechanic",
+      "product": "Mechanic",
+      "title": "Choose the next diagnostic test",
+      "category": "Automotive",
+      "audience": "Mechanics and workshop owners",
+      "status": "concept",
+      "problem": "Symptoms, repair history and readings often sit in different places, making the next diagnostic step harder to choose.",
+      "outcome": "A diagnostic brief would connect possible causes to evidence and suggest a test for the mechanic to review.",
+      "workflow": [
+        "Collect symptoms, conditions, history and measurements.",
+        "Separate reports from readings; compare causes and flag missing evidence.",
+        "The mechanic chooses the test and records the confirmed result."
+      ],
+      "authority": "The mechanic owns diagnosis, repair and vehicle safety.",
+      "limitations": [
+        "Missing readings remain unknown. Contradictions do not prove dishonesty, and diagnostic accuracy is untested."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "The customer reports a fault when the engine is warm, but only a cold-start reading exists.",
+        "output": "The reported condition has not been measured. Ask the mechanic what to check when warm before ranking causes."
+      },
+      "businessContribution": "Ask a workshop owner which parts of a case take the longest to reconstruct. Agree what a useful brief must include.",
+      "builderContribution": "Build a small evidence view that keeps each statement attached to its source and marks missing measurements.",
+      "evidenceRefs": [
+        "design-mechanic-diagnostic-copilot",
+        "illustration-mechanic-diagnostic-copilot"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=mechanic-diagnostic-copilot"
+    },
+    {
+      "slug": "auto-dealer-vehicle-trading",
+      "productId": "auto-dealer",
+      "product": "Auto Dealer",
+      "title": "From a listing to a buying decision",
+      "category": "Automotive",
+      "audience": "Independent vehicle dealers",
+      "status": "concept",
+      "problem": "A cheap vehicle can become an expensive purchase when its history and repair costs are unclear.",
+      "outcome": "Compare listings in a reasoned shortlist, then prepare a selling pack for the vehicle the dealer chooses.",
+      "workflow": [
+        "Collect comparable listings with source links.",
+        "Compare prices, missing facts and a mechanic's assessment.",
+        "The dealer decides and reviews the proposed selling copy."
+      ],
+      "authority": "The dealer makes commercial decisions; a qualified mechanic confirms technical findings.",
+      "limitations": [
+        "Unknown history and costs remain unknown. The concept does not buy, message or publish.",
+        "Automated collection depends on source rules and permission."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "One listing includes service records. A cheaper alternative has no history or repair estimate.",
+        "output": "Request the cheaper vehicle's history and a technical assessment before estimating its margin."
+      },
+      "businessContribution": "Have a dealer rank a small set of listings and explain what makes a vehicle worth inspecting.",
+      "builderContribution": "Build a comparison view with source links, explicit unknowns and an editable selling checklist.",
+      "evidenceRefs": [
+        "design-auto-dealer-vehicle-trading",
+        "illustration-auto-dealer-vehicle-trading"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=auto-dealer-vehicle-trading"
+    },
+    {
+      "slug": "salon-client-visits",
+      "productId": "beauty-salon",
+      "product": "Beauty Salon",
+      "title": "Keep a salon visit in one place",
+      "category": "Local operations",
+      "audience": "Hairdressers, beauticians and salon owners",
+      "status": "concept",
+      "problem": "An appointment starts in a message, moves to a calendar and ends in notes someone else must reconstruct.",
+      "outcome": "One visit record would connect the enquiry, confirmed appointment and service notes.",
+      "workflow": [
+        "Ask for the missing service details.",
+        "Suggest a slot using the salon's staff, room and duration rules.",
+        "Have the professional check the notes and proposed follow-up."
+      ],
+      "authority": "The salon confirms bookings and messages; qualified staff decide how to provide the service.",
+      "limitations": [
+        "No diagnosis of reactions or contraindications. Sensitive notes and photos require a defined purpose and permission."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "Could I come on Friday afternoon? The customer has not named a service.",
+        "output": "Which service would you like? We need that detail before checking a suitable slot. No appointment is booked."
+      },
+      "businessContribution": "Map the questions staff repeat and agree how an enquiry becomes a confirmed appointment.",
+      "builderContribution": "Build a draft enquiry form and visit summary. Keep proposed and confirmed details visibly separate.",
+      "evidenceRefs": [
+        "design-salon-client-visits",
+        "illustration-salon-client-visits"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=salon-client-visits"
+    },
+    {
+      "slug": "metal-workshop-job-memory",
+      "productId": "metal-workshop",
+      "product": "Metal Workshop",
+      "title": "Keep the right drawing with the job",
+      "category": "Local operations",
+      "audience": "Workshop owners, technologists and quality leads",
+      "status": "concept",
+      "problem": "As a job passes between people, drawing revisions, dimensions and inspection notes can lose their connection.",
+      "outcome": "A shared job record would show approved specifications, unresolved conflicts, the next step and who is responsible.",
+      "workflow": [
+        "Capture the enquiry and request missing measurements.",
+        "Attach approved drawings and flag conflicting versions.",
+        "Track the work; have a responsible person confirm inspection and handover."
+      ],
+      "authority": "Qualified people approve specifications, machining and inspection.",
+      "limitations": [
+        "Photos cannot establish missing dimensions or materials. The newest file is not necessarily approved.",
+        "No machine or safety-system control."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "Two notes specify widths of 600 mm and 640 mm; neither points to an approved drawing.",
+        "output": "The widths conflict. Confirm the approved specification before preparing production work."
+      },
+      "businessContribution": "Follow one job through the workshop and identify where people lose time asking about status or versions.",
+      "builderContribution": "Build a job timeline with approval state, source references and a clear stop when specifications conflict.",
+      "evidenceRefs": [
+        "design-metal-workshop-job-memory",
+        "illustration-metal-workshop-job-memory"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=metal-workshop-job-memory"
+    },
+    {
+      "slug": "lawyer-case-preparation",
+      "productId": "lawyer",
+      "product": "Lawyer",
+      "title": "Prepare a file a lawyer can verify",
+      "category": "Professional services",
+      "audience": "Lawyers preparing a matter from mixed documents",
+      "status": "concept",
+      "problem": "Messages, scans and notes may tell overlapping stories. A useful working file must make their sources traceable.",
+      "outcome": "Prepare a sourced chronology, evidence map, missing-document list and questions for counsel.",
+      "workflow": [
+        "Collect approved documents while preserving their sources.",
+        "Separate recorded facts, allegations and unanswered questions.",
+        "Give counsel a draft to verify and correct."
+      ],
+      "authority": "Counsel retains legal judgment, advice, strategy and all communication.",
+      "limitations": [
+        "Counsel verifies deadlines and legal issues. No invented conclusions or citations, client messages or filings."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "A message says goods arrived on Monday, but the attached receipt has no delivery date.",
+        "output": "Monday is an allegation in the message, not a date confirmed by the receipt. Request dated delivery evidence."
+      },
+      "businessContribution": "Ask a lawyer which preparation errors make a draft unusable and how they check a working file.",
+      "builderContribution": "Build a source-linked chronology using invented documents, with a separate field for allegations and unknowns.",
+      "evidenceRefs": [
+        "design-lawyer-case-preparation",
+        "illustration-lawyer-case-preparation"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=lawyer-case-preparation"
+    },
+    {
+      "slug": "broker-comparable-offers",
+      "productId": "financial-broker",
+      "product": "Financial Broker",
+      "title": "Compare the terms behind the price",
+      "category": "Professional services",
+      "audience": "Insurance and loan brokers",
+      "status": "concept",
+      "problem": "Two prices can look comparable while hiding different coverage limits, fees, periods or conditions.",
+      "outcome": "A sourced comparison would align assumptions and highlight differences for an authorised broker to review.",
+      "workflow": [
+        "Confirm the client's objective and approved source documents.",
+        "Compare equal assumptions; flag missing or unequal terms.",
+        "The broker checks freshness, suitability and the final recommendation."
+      ],
+      "authority": "An authorised broker owns advice, client contact and contract decisions.",
+      "limitations": [
+        "A lower price does not establish suitability. Verify current terms and prices; no approval or payout is guaranteed."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "Two insurance offers have different prices and different coverage limits.",
+        "output": "The prices are not yet comparable. Show the limits and ask the broker which common basis to use."
+      },
+      "businessContribution": "Have a broker explain which conditions change a comparison and which omissions require a stop.",
+      "builderContribution": "Build a table that links each term to its source and flags unequal assumptions before ranking offers.",
+      "evidenceRefs": [
+        "design-broker-comparable-offers",
+        "illustration-broker-comparable-offers"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=broker-comparable-offers"
+    },
+    {
+      "slug": "municipal-inbox-preparation",
+      "productId": "municipal-office",
+      "product": "Municipal Office",
+      "title": "Turn an inbox message into a working draft",
+      "category": "Public sector",
+      "audience": "Municipal clerks and office process owners",
+      "status": "concept",
+      "problem": "Clerks repeatedly copy details from messages and attachments before checking what is missing and who should handle them.",
+      "outcome": "For one submission type, prepare a sourced summary, routing suggestion and missing-information checklist.",
+      "workflow": [
+        "Use approved copies from one selected inbox or agenda.",
+        "Draft the summary, routing and checklist.",
+        "The clerk reviews the draft and verifies any possible deadline."
+      ],
+      "authority": "Officials retain decisions, signatures, official records and citizen communication.",
+      "limitations": [
+        "Work on copies without writing or sending. No decisions on rights or entitlements, or access to unrelated records."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "A submission mentions an attached plan, but the approved test copy contains only the message.",
+        "output": "The plan is missing from this copy. Draft a request for the clerk to review; nothing has been sent."
+      },
+      "businessContribution": "With a process owner, map one repeated submission and the exact point where a person must decide.",
+      "builderContribution": "Build a draft-only intake exercise on invented messages. Make missing attachments and unverified deadlines explicit.",
+      "evidenceRefs": [
+        "design-municipal-inbox-preparation",
+        "illustration-municipal-inbox-preparation"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=municipal-inbox-preparation"
+    },
+    {
+      "slug": "home-everyday-support",
+      "productId": "home-assistant",
+      "product": "Home Assistant",
+      "title": "One ordinary task, by voice",
+      "category": "Home and care",
+      "audience": "People at home and the family members they trust",
+      "status": "concept",
+      "problem": "Finding a phone and navigating menus can make a simple household task harder than it needs to be.",
+      "outcome": "Handle one task by voice, with clear confirmation and an understandable return to quiet.",
+      "workflow": [
+        "Listen for an agreed task through a clearly controlled microphone.",
+        "Use confirmed facts and read back any proposed outward action.",
+        "Wait for confirmation, then return to quiet."
+      ],
+      "authority": "The household chooses contacts, permitted tasks and the confirmation method.",
+      "limitations": [
+        "Never infer stock, a reply or consent from silence. Messages, calls and purchases need confirmation.",
+        "Visible microphone state and an accessible physical off switch are design requirements."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "Add rice to my shopping list. There is no confirmed record of the rice left at home.",
+        "output": "Draft list item: rice. Current stock is unknown, and no order has been placed."
+      },
+      "businessContribution": "Observe one everyday difficulty with a willing participant and ask what would make the interaction feel understandable and under their control.",
+      "builderContribution": "Prototype one short interaction with explicit unknowns, read-back and cancellation, using invented household details.",
+      "evidenceRefs": [
+        "design-home-everyday-support",
+        "illustration-home-everyday-support"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=home-everyday-support"
+    },
+    {
+      "slug": "home-growing-plan",
+      "productId": "home-assistant",
+      "product": "Home Assistant",
+      "title": "A small garden plan you can follow",
+      "category": "Home and care",
+      "audience": "Households starting a small garden or balcony plot",
+      "status": "concept",
+      "problem": "A beginner can collect more crops, supplies and instructions than their space or available time can support.",
+      "outcome": "Build a small plan around what the household eats: a task for today, this week and something to watch.",
+      "workflow": [
+        "Record food habits, space, light, water and available time.",
+        "Prepare a small plan and shopping list for review.",
+        "Keep next steps short and track what was grown and used."
+      ],
+      "authority": "The household chooses crops and purchases; an experienced person checks uncertain growing or safety advice.",
+      "limitations": [
+        "No guaranteed yield or share of household food. Photos cannot establish plant safety or a certain diagnosis.",
+        "Part of Home Assistant, not a separate garden robot."
+      ],
+      "example": {
+        "label": "Illustrative example · invented data",
+        "input": "The household uses herbs weekly and has two balcony pots, but light and water access are unrecorded.",
+        "output": "Today: check light and water. This week: choose herbs you use. Hold off buying supplies until the space is understood."
+      },
+      "businessContribution": "Ask a beginner what they use in the kitchen and what made previous growing attempts difficult.",
+      "builderContribution": "Build a three-item plan view and a simple harvest log, with questions where the household's inputs are missing.",
+      "evidenceRefs": [
+        "design-home-growing-plan",
+        "illustration-home-growing-plan"
+      ],
+      "canonicalUrl": "https://mechanimous.ai/?view=services&case=home-growing-plan"
+    }
+  ]
+}

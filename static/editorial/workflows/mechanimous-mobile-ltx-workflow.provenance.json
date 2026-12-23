@@ -1,0 +1,51 @@
+{
+  "title": "Archived Mechanimous mobile LTX-2.5 workflow",
+  "extracted_on": "2026-11-09",
+  "source_asset": "/mechanimous-mobile-hero.mp4",
+  "source_sha256": "05e2faa889070fad88401cf1e970e9ad07cd6f4fd2beb9871669bbe9a1d53dc5",
+  "source_metadata_field": "workflow",
+  "extraction": "Decoded the MP4 mdta workflow field from keys/ilst metadata. Preserved its UTF-8 payload byte for byte.",
+  "workflow_asset": "/editorial/workflows/mechanimous-mobile-ltx-workflow.json",
+  "workflow_sha256": "f30afc6a7b222f177c321faa3b96d9a8aee1ef096695c7054a0f16b6802fdf2d",
+  "workflow_bytes": 71316,
+  "workflow_characters": 71316,
+  "modifications": [],
+  "graph": {
+    "top_level_nodes": 7,
+    "subgraphs": 1,
+    "subgraph_nodes": 39,
+    "schema_version": 0.4,
+    "recorded_frontend_version": "1.49.6",
+    "declared_node_packages": [
+      "comfy-core"
+    ]
+  },
+  "input_replacement": {
+    "archived_image": "mechanimous-mobile-frame.png",
+    "archived_image_bytes_available": false,
+    "supplied_asset": "/mechanimous-mobile-frame.webp",
+    "supplied_sha256": "e409771d87ff3a9c4de807b23d0ab3e5bdf760ec3656a674c19b3200ca703d81",
+    "instructions": "Import the unchanged JSON, then upload/select the supplied WebP in BOTH Load First Frame and Load Last Frame. The WebP is a replacement input, not the absent original PNG bytes."
+  },
+  "review": {
+    "scope": "All JSON keys and string values, including recursively decoded URL escapes, node widgets, Markdown notes, model URLs and metadata. Long token-like strings reviewed as graph UUIDs.",
+    "strings_and_keys_scanned": 3519,
+    "categories": [
+      "private absolute paths",
+      "user-specific filesystem references",
+      "credential field names",
+      "token formats",
+      "email addresses",
+      "IPv4 and IPv6 addresses"
+    ],
+    "findings": [],
+    "sanitization_required": false
+  },
+  "execution_status": "Archived recorded workflow. Not rerendered or validated as a turnkey setup during extraction.",
+  "bounds": [
+    "Model weights are not included.",
+    "No external custom-node package is declared by the recorded nodes; this is not an environment lockfile.",
+    "Original template notes and internal defaults are preserved. Use the recorded values exposed by the outer subgraph.",
+    "The published WebP does not establish byte-identical reproduction of the original PNG-based render."
+  ]
+}

@@ -1,0 +1,154 @@
+{
+	"revision": "2026-11-10-configuration-evidence-3",
+	"scope": "Configuration and evidence inventory transcribed from the dated study reports, the 10 September first-boot check and the prior repair record. Historical records, not a current installation recipe or a fresh verification.",
+	"provenance": "/editorial/benchmarks/provenance.json",
+	"reproduction": {
+		"available": [
+			"Inspect the published aggregate values and reconstruct plots from them.",
+			"Read the recorded arm order, metric definitions, configuration and limitations in each study."
+		],
+		"notSupportedByThisPackage": [
+			"Rerun the historical inference campaigns from a complete pinned recipe.",
+			"Recalculate paired P2P effects or variability from individual repetitions.",
+			"Verify an unpublished source report against its published SHA-256 without obtaining that report."
+		],
+		"notIncluded": [
+			"Exact model repository/revision or model-file digests",
+			"Exact container image digest",
+			"Frozen request payloads and tokenizer artifacts",
+			"Executable campaign runner and analysis code",
+			"Per-repeat measurements and full telemetry"
+		],
+		"boundary": "A source report digest identifies the report used for transcription. It does not make the report or its private raw archive part of this package."
+	},
+	"studies": [
+		{
+			"id": "p2p",
+			"page": "/benchmarks/rtx-3090-p2p",
+			"testDate": "2026-09-10",
+			"testConditions": {
+				"powerLimitWattsPerGpu": 250,
+				"p2pTransport": "B1 off (SHM/direct) → C on (P2P/IPC) → B2 off (SHM/direct), in both directions. Only the NCCL P2P setting changes between arms.",
+				"patchedDriver": "NVIDIA Open 610.57.04 with the community P2P patch and GSP enabled in all three arms, including both P2P-off controls.",
+				"rebarVbiosEvidence": {
+					"bar1GiBPerGpu": 32,
+					"bar1ObservationDate": "2026-09-10",
+					"bar1Evidence": "Recorded on both GPUs in the first-boot check before the campaign; not a per-arm BAR1 measurement.",
+					"vbiosVersion": "94.02.42.80.9F",
+					"vbiosEvidence": "Recorded on both GPUs at first boot and reaffirmed by the campaign report. No firmware flash or change between arms."
+				},
+				"coolingBaseline": "Established LACT GPU fan curves; the later automatic motherboard airflow and v4 cooling comparisons had not yet run.",
+				"priorRepadDate": "2026-08-27",
+				"priorRepadScope": "Upper ASUS Strix: pads and paste replaced before this campaign; not a variable changed between arms."
+			},
+			"recordedConfiguration": {
+				"modelName": "Qwen3.8-27B W8A16-MTP, as recorded by the model and API",
+				"modelArchitecture": "qwen3_5",
+				"modelIdentityLimit": "The recorded name and architecture do not identify an exact downloadable checkpoint.",
+				"engine": "vLLM 0.27.2rc1.dev77+gac7509e2b",
+				"pytorch": "2.13.0+cu130",
+				"precision": "INT8 weights, BF16 activations, FP8 E4M3 KV cache",
+				"execution": "TP2 / PP1, one active sequence, MTP3, piecewise CUDA graphs, 8192 batch tokens",
+				"cache": "Prefix caching and chunked prefill; memory utilization 0.92",
+				"context": "Configured ceiling 262144 tokens; longest tested prompt plus output 164103",
+				"hardware": "2 × RTX 3090, 24 GB each, 250 W per GPU, PCIe Gen4 ×8 / ×8 under load, PHB topology, no NVLink",
+				"kernel": "Linux 7.1.8-1-default",
+				"driver": "NVIDIA Open 610.57.04 with community P2P patch, GSP enabled",
+				"driverSource": "https://github.com/aikitoria/open-gpu-kernel-modules/tree/461d638b7a91f73702001e343ec91b275a43ec35",
+				"ncclIdentity": "Initialization logs: 2.30.7+cuda13.3; Torch API: 2.29.7. Both observations are retained.",
+				"transport": "NCCL_P2P_DISABLE=1 → 0 → 1; NCCL_CUMEM_ENABLE=0 and custom all-reduce disabled in all arms"
+			},
+			"method": "One chronological OFF → ON → OFF campaign. Cold contexts have four matched triplets and hot contexts five. Paired effects are medians of per-repeat C / mean(B1, B2) - 1, not ratios of displayed arm medians.",
+			"aggregateFiles": [
+				"/editorial/benchmarks/rtx-3090-p2p.csv",
+				"/editorial/benchmarks/rtx-3090-p2p-ttft.csv"
+			],
+			"limits": "No randomized arm order or locked clocks. The source report lacked a kernel-log review for the load window. Correct-data checks are not long-term stability qualification. Hot prefill counts only newly processed tokens."
+		},
+		{
+			"id": "power",
+			"page": "/benchmarks/rtx-3090-power-limits",
+			"testDate": "2026-09-14",
+			"testConditions": {
+				"powerLimitWattsPerGpu": [
+					250,
+					270,
+					260,
+					280,
+					250
+				],
+				"powerLimitOrder": "Chronological visits; the same limit is applied to both GPUs at each visit.",
+				"p2pTransport": "P2P enabled throughout all five visits.",
+				"patchedDriver": "The P2P 610.57.04 driver stack remains the baseline; no driver or kernel change during the campaign.",
+				"rebarVbiosEvidence": {
+					"bar1GiBPerGpu": 32,
+					"bar1ObservationDate": "2026-09-10",
+					"bar1Evidence": "Earlier first-boot snapshot. This power campaign does not report a fresh BAR1 check.",
+					"vbiosVersion": "94.02.42.80.9F",
+					"vbiosEvidence": "Earlier 10 September identity on both GPUs. The power report records no firmware change during its visits, not a fresh firmware-version readout."
+				},
+				"coolingBaseline": "The same final v4 automatic GPU and motherboard cooling policy across all five visits. GPU curve: 85% from 50–70 °C core, then 100% at 75 °C. Actual fan demand may rise with power without a policy change.",
+				"priorRepadDate": "2026-08-27",
+				"priorRepadScope": "Upper ASUS Strix: pads and paste replaced before this campaign; not a variable changed between visits."
+			},
+			"recordedConfiguration": {
+				"modelName": "Qwen3.8-27B W8A16",
+				"engine": "vLLM 0.27.2rc1.dev77; the study records the same pinned image as the P2P campaign, but the image digest is not published here",
+				"execution": "TP2 / PP1, one active sequence, MTP3, P2P enabled",
+				"hardware": "Same dual RTX 3090 workstation; symmetric per-GPU power limits",
+				"armOrderWattsPerGpu": [
+					250,
+					270,
+					260,
+					280,
+					250
+				],
+				"longInputs": "Cold64: 65429 input + 256 output tokens. Cold128: 130827 + 256. Prefix-cache-cold inputs.",
+				"shortInputs": "Text: 70 + 512 tokens. Code: 84 + 512. Forced thinking: 88 + 4096. Output lengths use ignore_eos.",
+				"warmup": "Cooldown then 4–8 warmup blocks; last three hotspot and LACT-VRAM block means span at most 1 °C on each GPU"
+			},
+			"configurationLimit": "The detailed power page does not separately enumerate KV-cache precision or the complete launch command. Shared image identity alone is not a complete runtime configuration.",
+			"method": "Three assessed repetitions per visit for cold64, text and code; two for cold128 and forced thinking. Reported change ranges compare the opening and closing 250 W controls and are not confidence intervals.",
+			"aggregateFiles": [
+				"/editorial/benchmarks/rtx-3090-power-limits.csv",
+				"/editorial/benchmarks/rtx-3090-power-tradeoffs.csv"
+			],
+			"limits": "One sequential, non-randomized campaign. GPU energy is summed NVML energy-counter deltas, not whole-computer wall energy. Forced output lengths do not evaluate answer quality. Sound pressure and room temperature were not measured."
+		},
+		{
+			"id": "airflow",
+			"page": "/benchmarks/rtx-3090-airflow",
+			"testDate": "2026-09-13",
+			"testConditions": {
+				"powerLimitWattsPerGpu": 250,
+				"p2pTransport": "P2P/IPC enabled in both directions in both airflow arms.",
+				"patchedDriver": "The existing P2P driver stack is unchanged between arms; the final host receipt reports 610.57.04 on both GPUs.",
+				"rebarVbiosEvidence": {
+					"bar1GiBPerGpu": 32,
+					"bar1ObservationDate": "2026-09-10",
+					"bar1Evidence": "Earlier first-boot snapshot. This airflow campaign does not report a fresh BAR1 check.",
+					"vbiosVersion": "94.02.42.80.9F",
+					"vbiosEvidence": "Earlier 10 September version recorded on both GPUs. The airflow report records no VBIOS change, not a fresh firmware-version readout."
+				},
+				"coolingBaseline": "LACT GPU fan curves unchanged. Only motherboard airflow policy changes: automatic CPU/GPU-driven board curve first, original motherboard policy second.",
+				"priorRepadDate": "2026-08-27",
+				"priorRepadScope": "Upper ASUS Strix: pads and paste replaced before this campaign; not a variable changed between arms."
+			},
+			"recordedConfiguration": {
+				"modelName": "Qwen3.8-27B",
+				"engine": "vLLM; the same pinned container across both airflow arms. Its version and image digest are not specified in the detailed airflow extract.",
+				"precision": "W8A16 weights, BF16 compute, FP8 KV",
+				"execution": "TP2, MTP3, one active sequence, P2P/IPC in both directions",
+				"requests": "Frozen replay, temperature 0, thinking disabled, forced output lengths; cold input contains 65429 tokens",
+				"hardware": "Upper ASUS Strix and lower Zotac RTX 3090, 24 GB each; unchanged 250 W limits and LACT GPU fan curves",
+				"controller": "CoolerControl 5.0.0 for motherboard outputs; highest duty request from CPU Tctl, upper GPU core and lower GPU core curves, 50–100% duty"
+			},
+			"method": "Automatic motherboard curve first, original policy second. Seven blocks of cold64/prose/code per arm; four warmup blocks followed by three retained repetitions per workload. Thermals cover retained cold64 request windows.",
+			"aggregateFiles": [
+				"/editorial/benchmarks/rtx-3090-airflow-thermals.csv",
+				"/editorial/benchmarks/rtx-3090-airflow-performance.csv"
+			],
+			"limits": "No return arm, ambient normalization or proven thermal equilibrium. LACT VRAM is a reported channel without confirmed memory-junction calibration. Tiny rate differences are descriptive. No sound-pressure or whole-computer energy measurement; physical header-to-fan mapping remains unresolved."
+		}
+	]
+}
