@@ -14,10 +14,11 @@
 </script>
 
 <Seo
-	title="Playing God"
+	title="Playing God — An illustrated essay on AI doom"
+	headline="Playing God"
 	path="/playing-god"
 	type="article"
-	description="An illustrated story of AI, from finishing a sentence to building its own successor. Where does that leave us?"
+	description="What if AI could build its own successor? Zenith Runeblade explores AGI, recursive self-improvement and the risk of human extinction in this illustrated essay."
 	image="/doom/eclipse.webp"
 	imageAlt="A solar eclipse surrounded by a fiery orange corona."
 />

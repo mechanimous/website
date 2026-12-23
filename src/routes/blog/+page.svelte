@@ -42,14 +42,14 @@
 		{
 			tags: ['workflows'],
 			kind: 'Qwen-Image 2512 / Image generation',
-			title: 'Build the world in a still.',
+			title: 'Making the first frame with Qwen-Image.',
 			path: '/workflows/qwen-image-local',
 			text: 'Choose the model files in an existing ComfyUI setup, compose a frame and refine it with intent. Keep the workflow and a useful record of each experiment.'
 		},
 		{
 			tags: ['workflows'],
 			kind: 'LTX-2.5 / Image to video',
-			title: 'Give the still its motion.',
+			title: 'Animating a still with LTX-2.5 in ComfyUI.',
 			path: '/workflows/image-to-video-local',
 			text: 'Take a chosen image into a motion test. Inspect the examples, then download the archived mobile-hero workflow and replacement frame, with the steps for using them.'
 		}
@@ -87,8 +87,8 @@
 </script>
 
 <Seo
-	title="Blog — films, local AI and philosophy"
-	description="Films in the making, local AI experiments and essays on consciousness and identity from the Mechanimous atelier of Zenith Runeblade."
+	title="Blog — Local AI filmmaking, hardware and philosophy"
+	description="Follow Zenith Runeblade’s ComfyUI workflows on an RTX 3090, explore LychD through the Hexanomicon and read Playing God."
 	path="/blog"
 	image="/mechanimous-poster.webp"
 />
@@ -100,7 +100,7 @@
 			<canvas data-horizon="right" aria-hidden="true" {@attach paint}></canvas>
 			<div class="feature-copy">
 				<h2 id="featured-title">Playing<br /><em>God</em></h2>
-				<p>An illustrated essay on the future of intelligence</p>
+				<p>An illustrated essay on AGI and the risk of human extinction</p>
 				<span class="read-essay">Read the essay <span aria-hidden="true">↗</span></span>
 			</div>
 		</a>
@@ -120,7 +120,10 @@
 		<div class="introduction" id="about">
 			<p class="author-signature">Zenith Runeblade</p>
 			<p>I’m a Magus of the Fold. My craft is Mechamancy, the art of animating the inanimate.</p>
-			<p><a href="https://hexanomicon.dev/compositions/">Explore LychD compositions ↗</a></p>
+			<p>
+				Explore <a href={resolve('/projects#lychd')}>LychD</a> and its
+				<a href="https://hexanomicon.dev/compositions/">compositions in the Hexanomicon ↗</a>
+			</p>
 		</div>
 	</header>
 
@@ -158,8 +161,11 @@
 			aria-labelledby="world-heading"
 		>
 			<header class="chapter-heading">
-				<h2 id="world-heading">Making the Mechanimous scene</h2>
-				<p>How I developed the mage, lit the portal and brought it all to life on one RTX 3090.</p>
+				<h2 id="world-heading">Local AI filmmaking</h2>
+				<p>
+					How I made the Mechanimous scene on one RTX 3090, from the first still to the looping
+					shot.
+				</p>
 			</header>
 			<div class="creative-content">
 				<figure class="world-artifact">

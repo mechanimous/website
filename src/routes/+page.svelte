@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { asset, resolve } from '$app/paths';
-	import { dev } from '$app/environment';
+	import Seo from '$lib/components/Seo.svelte';
 	import { pushState, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { prefersReducedMotion } from 'svelte/motion';
@@ -61,14 +61,14 @@
 	const selectedCase = $derived(catalogue.cases.find((item) => item.slug === requestedCase));
 	const title = $derived(
 		selectedCase
-			? `${selectedCase.product}: ${selectedCase.title} | Mechanimous`
+			? `${selectedCase.product}: ${selectedCase.title}`
 			: view === 'services'
-				? 'Concept Catalogue | Mechanimous'
+				? 'Concept Catalogue'
 				: view === 'fold'
-					? 'The Fold | Mechanimous'
+					? 'The Fold'
 					: intro === 'services'
-						? 'Project Concepts | Mechanimous'
-						: 'Mechanimous | Animated Systems'
+						? 'Project Concepts'
+						: 'Local AI, filmmaking and LychD'
 	);
 
 	const description = $derived(
@@ -80,16 +80,12 @@
 					? 'The Fold is an open community for learning, making useful things and finding collaborators. Explore participation and two paths into project work.'
 					: intro === 'services'
 						? 'Explore the Mechanimous concept catalogue or find a partner for a project.'
-						: 'The creative work of Zenith Runeblade. Films, philosophy and notes on designing agentic systems.'
+						: 'Explore local AI filmmaking and RTX 3090 benchmarks by Zenith Runeblade. Read Playing God, an essay on AI doom, or discover LychD and the Hexanomicon.'
 	);
-	const canonicalUrl = $derived(
+	const canonicalPath = $derived(
 		selectedCase?.canonicalUrl ??
-			new URL(
-				view ? showroomHref(view) : intro === 'services' ? introHref('services') : '/',
-				'https://mechanimous.ai'
-			).href
+			(view ? showroomHref(view) : intro === 'services' ? introHref('services') : '/')
 	);
-	const previewImage = 'https://mechanimous.ai/mechanimous-poster.webp';
 
 	async function selectIntro(event: MouseEvent, tab: IntroTab) {
 		if (!isPlainClick(event)) return;
@@ -211,27 +207,7 @@
 	}
 </script>
 
-<svelte:head>
-	<title>{title}</title>
-	<meta name="description" content={description} />
-	<link rel="canonical" href={canonicalUrl} />
-	<meta property="og:type" content="website" />
-	<meta property="og:site_name" content="Mechanimous" />
-	<meta property="og:title" content={title} />
-	<meta property="og:description" content={description} />
-	<meta property="og:url" content={canonicalUrl} />
-	<meta property="og:image" content={previewImage} />
-	<meta
-		property="og:image:alt"
-		content="Mechanimous mage holding an open book beside a glowing portal. AI-generated artwork."
-	/>
-	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content={title} />
-	<meta name="twitter:description" content={description} />
-	<meta name="twitter:image" content={previewImage} />
-	<meta name="theme-color" content="#02060c" />
-	{#if dev}<meta name="robots" content="noindex, nofollow" />{/if}
-</svelte:head>
+<Seo {title} {description} path={canonicalPath} themeColor="#02060c" />
 
 <svelte:document onvisibilitychange={() => (documentVisible = !document.hidden)} />
 <svelte:window onkeydown={handleKey} />
@@ -378,8 +354,9 @@
 				{#if intro === 'mechamancy'}
 					<h3 id="panel-title" tabindex="-1"><span>The Path</span><span>To Mastery</span></h3>
 					<p class="panel-copy mechamancy-copy">
-						Unearth the ancient mysteries of the <a href="https://hexanomicon.dev">Hexanomicon</a>
-						and summon the <a href="https://hexanomicon.dev/divination/lich/">Lich</a>.
+						Open the <a href="https://hexanomicon.dev">Hexanomicon</a>, the grimoire of
+						<a href={resolve('/projects#lychd')}>LychD</a>, and summon the
+						<a href="https://hexanomicon.dev/divination/lich/">Lich</a>.
 					</p>
 					<p class="panel-copy mechamancy-copy">
 						Rise as a Magus of the Fold and let <a href="https://hexanomicon.dev/divination/"

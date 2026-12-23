@@ -4,7 +4,7 @@
 </script>
 
 <Seo
-	title="Mechanimous Garage prototype"
+	title="Garage — Interactive car showroom demo"
 	description="Browse the used-car showroom or try the dealer workflow. Upload vehicle photos, review showroom scenes and manage listings in this browser."
 	path="/garage"
 	image="/garage-demo/media/supra-scene.webp"

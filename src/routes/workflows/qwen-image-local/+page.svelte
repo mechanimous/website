@@ -6,8 +6,8 @@
 </script>
 
 <Seo
-	title="Qwen-Image 2512 on an RTX 3090 — A local image workflow"
-	description="A practical account of creating local images with Qwen-Image 2512 in ComfyUI: model files, a first generation, deliberate iteration and the limits of the saved record."
+	title="Qwen-Image 2512 in ComfyUI on an RTX 3090"
+	description="Generate images locally with Qwen-Image 2512 on a 24 GB RTX 3090. Find the three model files, compare sample frames and prepare a still for LTX-2.5 video."
 	path="/workflows/qwen-image-local"
 	image="/editorial/workflows/q_fashion.jpg"
 	type="article"
@@ -17,7 +17,7 @@
 <article class="workflow-story">
 	<a class="workflow-breadcrumb" href={resolve('/blog#make-a-world')}>← Creative workflows</a>
 	<div class="workflow-story-head">
-		<p class="eyebrow">Field record / Image generation</p>
+		<p class="eyebrow">Local AI filmmaking / Image generation</p>
 		<h1 class="page-title">Qwen-Image 2512.<br /><em>From text to a world.</em></h1>
 		<p class="lede">
 			Before animating the cloak or opening a portal, get the image right. This is the local

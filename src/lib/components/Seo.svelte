@@ -2,24 +2,38 @@
 	import { dev } from '$app/environment';
 	let {
 		title,
+		headline = title,
 		description,
 		path,
 		image = '/mechanimous-poster.webp',
 		imageAlt,
+		themeColor = '#090e13',
 		type = 'website',
 		tags = []
 	}: {
 		title: string;
+		headline?: string;
 		description: string;
 		path: string;
 		image?: string;
 		imageAlt?: string;
+		themeColor?: string;
 		type?: 'website' | 'article';
 		tags?: readonly string[];
 	} = $props();
-	const url = $derived(new URL(path, 'https://mechanimous.ai').href);
-	const imageUrl = $derived(new URL(image, 'https://mechanimous.ai').href);
-	const fullTitle = $derived(`${title} | Mechanimous`);
+	const root = 'https://mechanimous.ai/';
+	const url = $derived(new URL(path, root).href);
+	const imageUrl = $derived(new URL(image, root).href);
+	const home = $derived(url === root);
+	const fullTitle = $derived(home ? `Mechanimous | ${title}` : `${title} | Mechanimous`);
+	const publisher = {
+		'@type': 'Organization',
+		'@id': root + '#organization',
+		name: 'Mechanimous',
+		url: root,
+		logo: root + 'mechanimous-rune.png',
+		sameAs: ['https://github.com/mechanimous', 'https://www.youtube.com/@mechanimous']
+	};
 	const imageDescriptions: Record<string, string> = {
 		'/mechanimous-poster.webp':
 			'A hooded mechanical mage beside a cyan-violet portal. AI-generated Mechanimous artwork.',
@@ -32,9 +46,19 @@
 	const structuredData = $derived(
 		JSON.stringify({
 			'@context': 'https://schema.org',
-			'@type': type === 'article' ? 'Article' : 'WebPage',
-			name: title,
-			headline: title,
+			'@type': home ? 'WebSite' : type === 'article' ? 'Article' : 'WebPage',
+			name: home ? 'Mechanimous' : headline,
+			...(home
+				? { '@id': root + '#website' }
+				: {
+						isPartOf: {
+							'@type': 'WebSite',
+							'@id': root + '#website',
+							name: 'Mechanimous',
+							url: root
+						}
+					}),
+			publisher,
 			description,
 			url,
 			image: imageUrl,
@@ -42,10 +66,12 @@
 			...(tags.length ? { keywords: tags.join(', ') } : {}),
 			...(type === 'article'
 				? {
+						headline,
+						mainEntityOfPage: url,
 						author: {
 							'@type': 'Person',
 							name: 'Zenith Runeblade',
-							url: 'https://mechanimous.ai/blog#about'
+							url: root + 'blog#about'
 						}
 					}
 				: {})
@@ -76,7 +102,7 @@
 	<meta name="twitter:description" content={description} />
 	<meta name="twitter:image" content={imageUrl} />
 	<meta name="twitter:image:alt" content={socialImageAlt} />
-	<meta name="theme-color" content="#090e13" />
+	<meta name="theme-color" content={themeColor} />
 	{#if dev}<meta name="robots" content="noindex, nofollow" />{/if}
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -- JSON serialized above with script-breaking characters escaped. -->
 	{@html structuredDataElement}

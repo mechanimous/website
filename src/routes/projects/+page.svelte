@@ -4,8 +4,8 @@
 </script>
 
 <Seo
-	title="Projects"
-	description="Read Playing God, an illustrated essay about AI, and explore the interactive Mechanimous Garage."
+	title="Projects — Playing God, LychD and Garage"
+	description="Read Playing God, try the interactive Garage showroom and explore LychD, an open-source local AI project documented in the Hexanomicon."
 	path="/projects"
 	image="/garage-demo/media/supra-scene.webp"
 	imageAlt="A Toyota Supra in the Mechanimous Garage showroom."
@@ -23,7 +23,7 @@
 		/>
 	</a>
 	<div class="project-copy">
-		<p class="project-status">Illustrated essay</p>
+		<p class="project-status">Illustrated essay on AI doom</p>
 		<h2>Playing <em>God</em></h2>
 		<p class="description">
 			We asked a machine to finish a sentence. What happens when it can build its own successor?
@@ -50,6 +50,29 @@
 	</div>
 </article>
 
+<article class="project" id="lychd">
+	<img
+		src={asset('/mechanimous-poster.webp')}
+		alt="The mechanical mage reading the Hexanomicon beside a glowing portal."
+		width="1664"
+		height="928"
+		loading="lazy"
+	/>
+	<div class="project-copy">
+		<p class="project-status">Open-source local AI · Pre-alpha</p>
+		<h2>LychD &amp; the Hexanomicon</h2>
+		<p class="description">
+			LychD is a project to give an AI agent memory and tools on your own hardware. Its
+			documentation, the Hexanomicon, calls that agent the Lich. Mechanimous sponsors the work and
+			<a href={resolve('/partners')}>Snayu develops the core</a>.
+		</p>
+		<div class="project-links">
+			<a class="text-link" href="https://hexanomicon.dev/">Read the Hexanomicon ↗</a>
+			<a class="text-link" href="https://github.com/hexanomicon/lychd">LychD on GitHub ↗</a>
+		</div>
+	</div>
+</article>
+
 <style>
 	.project {
 		display: grid;
@@ -72,6 +95,11 @@
 	.project-status {
 		color: var(--gold);
 		font: 0.875rem/1.5 var(--mono);
+	}
+	.project-links {
+		display: flex;
+		gap: 0.4rem 1.5rem;
+		flex-wrap: wrap;
 	}
 	h2 {
 		padding-top: 0.6rem;

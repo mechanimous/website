@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { asset } from '$app/paths';
+	import { asset, resolve } from '$app/paths';
 	import Seo from '$lib/components/Seo.svelte';
 </script>
 
 <Seo
-	title="Partners"
+	title="Partners — Snayu and LychD core development"
 	description="Meet Snayu, Mechanimous’s software engineering partner. The India-based team develops LychD’s core and delivers custom software worldwide."
 	path="/partners"
 />
@@ -26,8 +26,8 @@
 		<p class="role">LychD core development &amp; custom software</p>
 		<p>
 			Snayu is an independent software engineering team and a partner of Mechanimous. They develop
-			the core of <a href="https://github.com/hexanomicon/lychd">LychD</a> and build custom software for
-			clients worldwide, including in Europe.
+			the core of <a href={resolve('/projects#lychd')}>LychD</a> and build custom software for clients
+			worldwide, including in Europe.
 		</p>
 		<p>
 			For work that needs people on the ground, Snayu is starting with in-person consultations, site

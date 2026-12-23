@@ -20,8 +20,8 @@ The hood remains a completely dark faceless void with no eyes. All movement is f
 </script>
 
 <Seo
-	title="From a Qwen image to LTX-2.5 video — A local creative workflow"
-	description="Animate a chosen still with LTX-2.5 in ComfyUI. Watch local examples, download the archived mobile hero workflow and inspect its model files, saved prompt and settings."
+	title="LTX-2.5 image to video in ComfyUI on an RTX 3090"
+	description="Turn a Qwen-Image still into video locally on a 24 GB RTX 3090. Watch the motion tests and download the ComfyUI workflow for the Mechanimous mobile loop."
 	path="/workflows/image-to-video-local"
 	image="/editorial/workflows/q_mage.jpg"
 	type="article"
@@ -31,11 +31,11 @@ The hood remains a completely dark faceless void with no eyes. All movement is f
 <article class="workflow-story">
 	<a class="workflow-breadcrumb" href={resolve('/blog#make-a-world')}>← Creative workflows</a>
 	<div class="workflow-story-head">
-		<p class="eyebrow">Field record / Image to video</p>
+		<p class="eyebrow">Local AI filmmaking / Image to video</p>
 		<h1 class="page-title">LTX-2.5.<br /><em>From still to motion.</em></h1>
 		<p class="lede">
-			The composition is already there. Now work on the wind, the fabric, the light and the pause
-			between movements. A local path from a Qwen image to an LTX-2.5 video.
+			How do you make a cloak catch the wind without moving the whole mountain? I took a Qwen-Image
+			still into ComfyUI and animated it locally with LTX-2.5 on one RTX 3090.
 		</p>
 		<div class="meta-line">
 			<span>By Zenith Runeblade</span>

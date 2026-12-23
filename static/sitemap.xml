@@ -2,20 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://mechanimous.ai/</loc>
+		<lastmod>2026-12-23</lastmod>
 	</url>
 	<url><loc>https://mechanimous.ai/build</loc></url>
-	<url><loc>https://mechanimous.ai/blog</loc></url>
-	<url><loc>https://mechanimous.ai/projects</loc></url>
-	<url><loc>https://mechanimous.ai/garage</loc></url>
-	<url><loc>https://mechanimous.ai/playing-god</loc></url>
-	<url><loc>https://mechanimous.ai/partners</loc></url>
+	<url>
+		<loc>https://mechanimous.ai/blog</loc>
+		<lastmod>2026-12-23</lastmod>
+	</url>
+	<url>
+		<loc>https://mechanimous.ai/projects</loc>
+		<lastmod>2026-12-23</lastmod>
+	</url>
+	<url>
+		<loc>https://mechanimous.ai/garage</loc>
+		<lastmod>2026-12-23</lastmod>
+	</url>
+	<url>
+		<loc>https://mechanimous.ai/playing-god</loc>
+		<lastmod>2026-12-23</lastmod>
+	</url>
+	<url>
+		<loc>https://mechanimous.ai/partners</loc>
+		<lastmod>2026-12-23</lastmod>
+	</url>
 	<url><loc>https://mechanimous.ai/blog/the-bridge-that-was-never-needed</loc></url>
 	<url><loc>https://mechanimous.ai/blog/trimurti</loc></url>
 	<url><loc>https://mechanimous.ai/build/tweaks/rtx-3090-repad</loc></url>
 	<url><loc>https://mechanimous.ai/build/tweaks/rtx-3090-p2p</loc></url>
 	<url><loc>https://mechanimous.ai/build/tweaks/rtx-3090-rebar</loc></url>
-	<url><loc>https://mechanimous.ai/workflows/qwen-image-local</loc></url>
-	<url><loc>https://mechanimous.ai/workflows/image-to-video-local</loc></url>
+	<url>
+		<loc>https://mechanimous.ai/workflows/qwen-image-local</loc>
+		<lastmod>2026-12-23</lastmod>
+	</url>
+	<url>
+		<loc>https://mechanimous.ai/workflows/image-to-video-local</loc>
+		<lastmod>2026-12-23</lastmod>
+	</url>
 	<url><loc>https://mechanimous.ai/benchmarks</loc></url>
 	<url><loc>https://mechanimous.ai/benchmarks/rtx-3090-p2p</loc></url>
 	<url><loc>https://mechanimous.ai/benchmarks/rtx-3090-power-limits</loc></url>
